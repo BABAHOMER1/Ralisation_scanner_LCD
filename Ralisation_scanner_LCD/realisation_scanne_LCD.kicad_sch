@@ -5,10 +5,10 @@
 	(uuid "c960b487-86fe-45e2-a15b-672b47d02dc9")
 	(paper "A4")
 	(title_block
-		(title "Scanne I2C")
-		(date "2026-11-06")
-		(rev "0.2")
-		(company "Lycée Paul Langevin ")
+		(title "Scanner I2C LCD")
+		(date "2026-11-26")
+		(rev "0.3")
+		(company "Lycée Paul Langevin")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -2860,7 +2860,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ATtiny44A-P"
+		(property "Value" "ATtiny84-PU"
 			(at 76.2 116.8399 0)
 			(effects
 				(font
@@ -2967,7 +2967,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "HD44780"
 			(at 140.5733 72.39 0)
 			(effects
 				(font
@@ -3212,7 +3212,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700"
+		(property "Value" "4.7k"
 			(at 173.99 101.5999 0)
 			(effects
 				(font
@@ -3680,7 +3680,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 67.31 110.4899 0)
 			(effects
 				(font
@@ -4026,7 +4026,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 210.82 113.03 0)
 			(effects
 				(font
@@ -4093,7 +4093,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700"
+		(property "Value" "4.7k"
 			(at 182.88 101.5999 0)
 			(effects
 				(font
