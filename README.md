@@ -25,7 +25,7 @@ De nombreux composants I2C (écrans, capteurs...) ont une adresse difficile à t
 - [ ] Le programme de test se lance lorsque l'on appuie sur le bouton.
 - [ ] Le programme permet de scanner le bus I2C et d'afficher les adresses détectées sur l'écran LCD.
 - [ ] Un seul module I2C étant branché à la fois, le programme s'arrête à la première adresse trouvée.
-- [ ] 
+
 ## Procédure de test
 
 La procédure permet de vérifier progressivement le bon fonctionnement du scanner I2C et de l'affichage l'adresses sur l'écran LCD.
