@@ -6,8 +6,13 @@
 	(paper "A4")
 	(title_block
 		(title "Scanner I2C LCD")
+<<<<<<< HEAD:realisation_scanne_LCD.kicad_sch
 		(date "2026-12-18")
 		(rev "1.5")
+=======
+		(date "2026-11-29")
+		(rev "1.4")
+>>>>>>> 2e02b9e2928bd775764d4b90eb59ca3c70c1aa7b:Ralisation_scanner_LCD/realisation_scanne_LCD.kicad_sch
 		(company "Lycée Paul Langevin")
 		(comment 1 "Duriatti Antony")
 	)
